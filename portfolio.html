@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Khushbu — Data Science · AI · ML Portfolio</title>
+<meta name="description" content="Khushbu — B.Tech CSE student specializing in Data Science, AI & ML. Premium futuristic portfolio showcasing projects, skills and certifications." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/portfolio.css" />
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">INITIALIZING</div>
+</div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Animated background -->
+<canvas id="particles"></canvas>
+<div class="bg-orbs">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="grid-overlay"></div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <a href="#hero" class="logo">K<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#hero" class="nav-link active">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#timeline" class="nav-link">Journey</a></li>
+    <li><a href="#certs" class="nav-link">Certs</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-tag reveal">// AI · ML · DATA SCIENCE</div>
+    <h1 class="hero-name reveal">
+      <span class="glow-text">KHUSHBU</span>
+    </h1>
+    <h2 class="hero-sub reveal">
+      <span id="typed"></span><span class="caret">|</span>
+    </h2>
+    <p class="hero-desc reveal">
+      Crafting intelligence from data — building dashboards, ML models, and
+      futuristic experiences from New Delhi.
+    </p>
+    <div class="hero-cta reveal">
+      <a href="/Khushbu_Resume.pdf" target="_blank" class="btn btn-primary magnetic"><span>View Resume</span></a>
+      <a href="#projects" class="btn btn-ghost magnetic"><span>Explore Projects</span></a>
+      <a href="#contact" class="btn btn-outline magnetic"><span>Contact Me</span></a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="section-head reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About <span class="grad-text">Me</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-photo reveal">
+      <div class="photo-ring"></div>
+      <div class="photo-wrap">
+        <img src="/khushbu.jpg" alt="Khushbu portrait" />
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="about-lead reveal">
+        Hi, I'm <strong>Khushbu</strong> — a B.Tech Computer Science undergraduate
+        at Maharishi University of Information Technology, deeply passionate about
+        <em>Data Science, AI & Machine Learning</em>. I love transforming raw data
+        into stories, dashboards and intelligent systems.
+      </p>
+      <div class="about-cards">
+        <div class="glass-card reveal" data-tilt>
+          <div class="card-icon">✦</div>
+          <h3>Passion</h3>
+          <p>Turning messy data into clear, actionable insights through visualisation and ML.</p>
+        </div>
+        <div class="glass-card reveal" data-tilt>
+          <div class="card-icon">◈</div>
+          <h3>Skills</h3>
+          <p>Python, SQL, Power BI, Tableau, Pandas, Scikit-learn and modern web stack.</p>
+        </div>
+        <div class="glass-card reveal" data-tilt>
+          <div class="card-icon">➤</div>
+          <h3>Goals</h3>
+          <p>Become a top-tier Data Scientist building AI products with real-world impact.</p>
+        </div>
+        <div class="glass-card reveal" data-tilt>
+          <div class="card-icon">❖</div>
+          <h3>Interests</h3>
+          <p>Generative AI, dashboards, hackathons, design systems and clean UI.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="section-head reveal">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Tech <span class="grad-text">Stack</span></h2>
+  </div>
+  <div class="skills-grid" id="skillsGrid">
+    <!-- injected by JS -->
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="section-head reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Featured <span class="grad-text">Projects</span></h2>
+  </div>
+  <div class="filters reveal" id="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="ai">AI</button>
+    <button class="filter" data-filter="ml">ML</button>
+    <button class="filter" data-filter="web">Web</button>
+    <button class="filter" data-filter="ds">Data Science</button>
+  </div>
+  <div class="projects-grid" id="projectsGrid"></div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section" id="timeline">
+  <div class="section-head reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Education & <span class="grad-text">Journey</span></h2>
+  </div>
+  <div class="timeline">
+    <div class="t-line"></div>
+    <div class="t-item reveal">
+      <div class="t-node"></div>
+      <div class="glass-card t-card" data-tilt>
+        <span class="t-date">2023 — 2027</span>
+        <h3>B.Tech, Computer Science</h3>
+        <p>Maharishi University of Information Technology, Noida</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-node"></div>
+      <div class="glass-card t-card" data-tilt>
+        <span class="t-date">2025 — 2026</span>
+        <h3>Python for ML & Visualization</h3>
+        <p>UpGrad certification — end-to-end ML workflow with visual storytelling.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-node"></div>
+      <div class="glass-card t-card" data-tilt>
+        <span class="t-date">2025 — 2026</span>
+        <h3>Brewing Codes 4.0 & 3.0</h3>
+        <p>MUIT × UpGrad — hands-on programming &amp; product sprints.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-node"></div>
+      <div class="glass-card t-card" data-tilt>
+        <span class="t-date">2026</span>
+        <h3>Generative AI Workshop</h3>
+        <p>iHUB DivyaSampark — building with modern GenAI tooling.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-node"></div>
+      <div class="glass-card t-card" data-tilt>
+        <span class="t-date">2022</span>
+        <h3>Class XII — Veer Savarkar SKV No.1</h3>
+        <p>Foundational years in mathematics &amp; computer science.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section" id="certs">
+  <div class="section-head reveal">
+    <span class="section-num">05</span>
+    <h2 class="section-title">Certifications & <span class="grad-text">Honors</span></h2>
+  </div>
+  <div class="certs-grid" id="certsGrid"></div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="section" id="stats">
+  <div class="section-head reveal">
+    <span class="section-num">06</span>
+    <h2 class="section-title">By the <span class="grad-text">Numbers</span></h2>
+  </div>
+  <div class="stats-grid">
+    <div class="stat glass-card reveal"><div class="stat-num" data-count="6">0</div><p>Projects Built</p></div>
+    <div class="stat glass-card reveal"><div class="stat-num" data-count="6">0</div><p>Certifications</p></div>
+    <div class="stat glass-card reveal"><div class="stat-num" data-count="150">0</div><p>DSA Problems Solved</p></div>
+    <div class="stat glass-card reveal"><div class="stat-num" data-count="3">0</div><p>Hackathons</p></div>
+    <div class="stat glass-card reveal"><div class="stat-num" data-count="2">0</div><p>Internships</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="section-head reveal">
+    <span class="section-num">07</span>
+    <h2 class="section-title">Let's <span class="grad-text">Connect</span></h2>
+  </div>
+  <div class="contact-wrap">
+    <form class="contact-form glass-card reveal" id="contactForm">
+      <div class="field">
+        <input type="text" id="name" required />
+        <label for="name">Your Name</label>
+      </div>
+      <div class="field">
+        <input type="email" id="email" required />
+        <label for="email">Email Address</label>
+      </div>
+      <div class="field">
+        <textarea id="msg" rows="5" required></textarea>
+        <label for="msg">Message</label>
+      </div>
+      <button type="submit" class="btn btn-primary magnetic send-btn"><span>Send Message →</span></button>
+      <div class="form-status" id="formStatus"></div>
+    </form>
+    <div class="contact-side reveal">
+      <h3>Reach me directly</h3>
+      <a href="mailto:rkhushbu1224@gmail.com" class="contact-link">✉ rkhushbu1224@gmail.com</a>
+      <a href="tel:+918287886826" class="contact-link">☎ +91 82878 86826</a>
+      <a class="contact-link">⚲ New Delhi, India</a>
+      <div class="socials">
+        <a href="https://github.com/rkhushbu1224-ship-it" target="_blank" class="social" aria-label="GitHub">GH</a>
+        <a href="#" target="_blank" class="social" aria-label="LinkedIn">IN</a>
+        <a href="mailto:rkhushbu1224@gmail.com" class="social" aria-label="Email">@</a>
+        <a href="#" target="_blank" class="social" aria-label="Instagram">IG</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-line"></div>
+  <div class="footer-inner">
+    <a href="#hero" class="logo">K<span>.</span></a>
+    <p>© <span id="year"></span> Khushbu — Crafted with code &amp; curiosity.</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/portfolio.js"></script>
+</body>
+</html>
